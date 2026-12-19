@@ -1,0 +1,33 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Office 打开文档时产生的锁定文件
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+.~lock.*#
+
+# 同步工具冲突副本
+*conflict*
+*冲突*
+
+# Python（若用脚本批量处理 PDF）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
